@@ -10,3 +10,5 @@ Classifies SMS messages as spam or ham.
 **Note:** this is practice data, and a few labels look doubtful, so real-world results may be lower.
 
 ![Results](results.png)
+
+![Predictions](predictions.png)
