@@ -8,3 +8,5 @@ Classifies SMS messages as spam or ham.
 **Results (spam class, both models):** Precision 0.991, Recall 0.986, F1 0.989
 
 **Note:** this is practice data, and a few labels look doubtful, so real-world results may be lower.
+
+![Results](results.png)
